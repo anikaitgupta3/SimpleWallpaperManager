@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".WallpaperDetails">
+
+    <!-- TODO: Update blank fragment layout -->
+    <ImageView
+        android:id="@+id/wallpaperImageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.25"
+         />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:layout_weight="0.75">
+        <ImageButton
+            android:id="@+id/screenSetBtn"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:srcCompat="@drawable/set_main_screen"
+            android:layout_weight="1"/>
+        <ImageButton
+            android:id="@+id/lockScreenSetBtn"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:srcCompat="@drawable/set_lock_screen"
+            android:layout_weight="1"/>
+        <ImageButton
+            android:id="@+id/lockAndMainScreenSetBtn"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:srcCompat="@drawable/both"
+            android:layout_weight="1"/>
+
+
+
+
+
+    </LinearLayout>
+
+</LinearLayout>

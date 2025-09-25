@@ -1,0 +1,53 @@
+<div class="step-text">
+<h5 id="description">Description</h5>
+<p>
+  In this stage, you will have practical skills in Picasso.
+</p>
+<br/>
+<br/>
+<h5 id="objectives"> Objectives </h5>
+<ol>
+<li>
+    Update a <code class="java">RecyclerView</code> adapter. Set images to items using Picasso.
+  </li>
+<li>
+    Create a <code class="java">RecyclerView</code> adapter.
+  </li>
+<li>Tests may pass an <code class="java">imageUrlList</code>
+    as <code class="java">Serializable</code> to <code class="java">MainActivity</code>
+    through <code class="java">intent.extras</code>.
+    Retrieve that <code class="java">imageUrlList</code>,
+    using the key <code class="java">"imageUrlList"</code>.
+    Cast it back to a list to be able to use it as a list.
+    The type signature of <code class="java">imageUrlList</code>
+    is <code class="java">List&lt;String&gt;</code>. In case no <code class="java">imageUrlList</code> is passed,
+    use the following as the default value:
+    <pre><code class="java">val defaultUrlList = listOf(
+       "https://ucarecdn.com/26d28a62-ced1-437c-82b2-faae9cb65920/",
+       "https://ucarecdn.com/ce2e77eb-553b-4e4a-82b7-cbd2f6ce0ac4/",
+       "https://ucarecdn.com/f4dce147-bf2a-4852-8064-a4bdb766ca4e/",
+       "https://ucarecdn.com/8b1c0fbf-3c07-425a-943e-d81219d12440/",
+       "https://ucarecdn.com/b8d0e783-afaa-46b5-973d-cd433edf59ef/",
+)</code></pre>
+</li>
+<li>
+    In Picasso, set <code class="java">placeholder.png</code> to the placeholder that will be displayed until the image is loaded.Set the <code class="java">error.xml</code> image via the <code class="java">.error()</code> function for images that have failed to load.
+  </li>
+</ol>
+<p>
+  obs: tests assume the existence of many image files located on /res/drawable. It should be loaded
+  automatically with the project, but if for some reason they go missing use this link to
+  restore the contents of this folder
+  <a href="https://cogniterra.org/media/attachments/lesson/29700/drawable.zip" rel="noopener noreferrer nofollow" target="_blank">
+    https://cogniterra.org/media/attachments/lesson/29700/drawable.zip
+  </a>
+</p>
+<br/>
+<br/>
+<h5 id="examples">Examples</h5>
+<p><strong>Example 1:</strong> <em>recyclerView with items</em></p>
+<picture><img alt="" height="640" name="task1.gif" src="https://ucarecdn.com/72d506ff-0429-4b04-a135-fc91e79aff84/" width="300"/></picture>
+<p><strong>Example 2:</strong> <em>recyclerView with items</em></p>
+<picture><img alt="" height="640" name="task2.gif" src="https://ucarecdn.com/3249093c-5b24-4783-b6d3-e36c1940ef1e/" width="300"/></picture>
+
+</div>

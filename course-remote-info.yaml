@@ -1,0 +1,129 @@
+hyperskill_project:
+  id: 353
+  ide_files: https://hyperskill.org/api/projects/353/additional-files/additional_files.json
+  is_template_based: false
+  use_ide: true
+  environment: android
+update_date: "Thu, 06 Feb 2025 05:53:22 UTC"
+stages:
+  - id: 2071
+    step: 29140
+    is_completed: true
+  - id: 2072
+    step: 29141
+    is_completed: true
+  - id: 2073
+    step: 29142
+    is_completed: true
+  - id: 2074
+    step: 29143
+    is_completed: false
+topics:
+  0:
+    - title: Data structures
+      theory_id: 40371
+    - title: Abstract and concrete data structures
+      theory_id: 16927
+    - title: Introduction to UI/UX
+      theory_id: 14603
+    - title: Layout grids
+      theory_id: 14922
+    - title: Interface elements
+      theory_id: 15253
+    - title: Input fields and field labels
+      theory_id: 15447
+    - title: Fonts
+      theory_id: 15045
+    - title: Feedback
+      theory_id: 15308
+    - title: "Write, compile, and run"
+      theory_id: 3739
+    - title: "Basic terms: JVM, JRE, JDK"
+      theory_id: 3499
+    - title: Operating systems
+      theory_id: 9704
+    - title: Command line overview
+      theory_id: 8977
+    - title: Parameters and options
+      theory_id: 9746
+    - title: Stack
+      theory_id: 5252
+    - title: Fragments
+      theory_id: 12981
+    - title: Fragment communication and lifecycle
+      theory_id: 21929
+    - title: Navigation graph
+      theory_id: 34928
+    - title: Build tools
+      theory_id: 4284
+    - title: "Gradle: overview"
+      theory_id: 5075
+    - title: External resources
+      theory_id: 6216
+    - title: Android studio basics
+      theory_id: 11048
+    - title: API Levels
+      theory_id: 11312
+    - title: Introduction to Android
+      theory_id: 6331
+    - title: XML
+      theory_id: 6901
+    - title: Android Project Structure
+      theory_id: 10752
+    - title: AndroidManifest File
+      theory_id: 10762
+    - title: Resources
+      theory_id: 11087
+    - title: Values
+      theory_id: 11370
+    - title: XML Layouts
+      theory_id: 10997
+    - title: Retrieving Declared Views
+      theory_id: 20346
+    - title: View Binding
+      theory_id: 12927
+    - title: "Text, images, and buttons"
+      theory_id: 12918
+    - title: Toast
+      theory_id: 11973
+    - title: Event listeners
+      theory_id: 12822
+    - title: Intent
+      theory_id: 11965
+    - title: Activity
+      theory_id: 15455
+    - title: Tasks and back stack
+      theory_id: 16653
+    - title: RecyclerView
+      theory_id: 18600
+    - title: "Linear, Frame, Relative layouts"
+      theory_id: 11981
+  1:
+    - title: build.gradle files
+      theory_id: 15053
+    - title: "Starting Activities: intents in detail"
+      theory_id: 24801
+    - title: Customizing RecyclerView
+      theory_id: 19037
+    - title: RecyclerView Adapter mastery
+      theory_id: 20429
+    - title: Parcel and Bundle
+      theory_id: 27364
+  2:
+    - title: Loading images with Picasso
+      theory_id: 16044
+    - title: Vector and raster graphics
+      theory_id: 14210
+    - title: Graphic file formats
+      theory_id: 14344
+  3:
+    - title: AlertDialog
+      theory_id: 12330
+    - title: Permissions
+      theory_id: 23292
+    - title: Drawables overview
+      theory_id: 12832
+    - title: Graphics overview. Implementing a Drawable
+      theory_id: 13899
+    - title: Bitmap
+      theory_id: 16539

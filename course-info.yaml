@@ -1,0 +1,11 @@
+type: hyperskill
+title: Simple Wallpaper Manager
+language: English
+summary: <p>Create your app to load photos with Picasso and display them on the device
+  home or lock screens.</p><br/><br/>Learn more at <a href="https://hyperskill.org/projects/353?utm_source=ide&utm_medium=ide&utm_campaign=ide&utm_content=project-card">https://hyperskill.org/projects/353</a>
+programming_language: Kotlin
+environment: Android
+content:
+  - Simple Wallpaper Manager
+mode: Study
+yaml_version: 1

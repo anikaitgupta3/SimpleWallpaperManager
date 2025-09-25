@@ -1,0 +1,68 @@
+<div class="step-text">
+<h5 id="description">Description</h5>
+<p>
+  In this stage, when the RecyclerView item is clicked, you move the image in that item to the next fragment and set it to the ImageView in the next fragment. Next, you'll learn how to set images to the screen using the wallpaper class.
+</p>
+<br/>
+<br/>
+<h5 id="objectives"> Objectives </h5>
+<ol>
+<li>
+    Create a <code class="java"><span style="color: #64b0f4;">WallpaperDetails</span></code> fragment.
+  </li>
+<li>
+    When the <code class="java"><span style="color: #64b0f4;">RecyclerView</span></code>
+    item is clicked, pass the item's image data to the
+    <code class="java"><span style="color: #64b0f4;">WallpaperDetails</span></code> fragment
+    and set the image to the <code class="java"><span style="color: #64b0f4;">ImageView</span></code> using Picasso.
+  </li>
+<li>
+    In the <code class="java"><span style="color: #64b0f4;">WallpaperDetails</span></code>
+    add an <code class="java"><span style="color: #64b0f4;">ImageView</span></code>
+    with id <code class="java"><span style="color: #64b0f4;">wallpaperImageView</span></code>.
+    The <code class="java"><span style="color: #64b0f4;">ImageView</span></code> fills the entire screen.
+  </li>
+<li>
+    In the <code class="java"><span style="color: #64b0f4;">WallpaperDetails</span></code>
+    add an <code class="java"><span style="color: #64b0f4;">ImageButton</span></code>
+    with id <code class="java"><span style="color: #64b0f4;">screenSetBtn</span></code>.
+    Set the src image with the <code class="java"><span style="color: #64b0f4;">set_main_screen</span></code>
+    drawable present on the drawables folder.
+    When clicked use WallpaperManager to set the wallpaper of the mobile device using the flag
+    <code class="java"><span style="color: #64b0f4;">WallpaperManager.FLAG_SYSTEM</span></code>
+</li>
+<li>
+    In the <code class="java"><span style="color: #64b0f4;">WallpaperDetails</span></code>
+    add an <code class="java"><span style="color: #64b0f4;">ImageButton</span></code>
+    with id <code class="java"><span style="color: #64b0f4;">lockScreenSetBtn</span></code>.
+    Set the src image with the <code class="java"><span style="color: #64b0f4;">set_lock_screen</span></code>
+    drawable present on the drawables folder.
+    When clicked use WallpaperManager to set the wallpaper of the lock screen using the flag
+    <code class="java"><span style="color: #64b0f4;">WallpaperManager.FLAG_LOCK</span></code></li>
+<li>Add a <code class="java"><span style="color: #64b0f4;">ImageButton</span></code>
+    with id <code class="java"><span style="color: #64b0f4;">lockAndMainScreenSetBtn</span></code>.
+    When clicked use WallpaperManager to set both the device and the lock screen wallpaper
+    using same flags as above
+  </li>
+<li>
+    To retrieve the <code class="java"><span style="color: #64b0f4;">WallpaperManager</span></code>
+    instance you can use
+    <pre><code class="java">
+val wallpaperManager = WallpaperManager.getInstance(requireContext())</code></pre>
+    and you can set the wallpaper using <code class="java">setBitmap(bitmap, null, false, flag)</code>
+</li>
+</ol>
+<p>
+  obs: tests assume the existence of many image files located on /res/drawable. It should be loaded
+  automatically with the project, but if for some reason they go missing use this link to
+  restore the contents of this folder
+  <a href="https://cogniterra.org/media/attachments/lesson/29700/drawable.zip" rel="noopener noreferrer nofollow" target="_blank">
+    https://cogniterra.org/media/attachments/lesson/29700/drawable.zip
+  </a>
+</p>
+<br/>
+<br/>
+<h5 id="examples">Examples</h5>
+<p><strong>Example 1:</strong> <em>recyclerView with items</em></p>
+<picture><source media="(max-width: 480px)" srcset="https://ucarecdn.com/94f8f3ae-8706-44c0-a971-232cea6ce480/-/stretch/off/-/resize/480x/-/format/webp/ 1x,https://ucarecdn.com/94f8f3ae-8706-44c0-a971-232cea6ce480/-/stretch/off/-/resize/960x/-/format/webp/ 2x,https://ucarecdn.com/94f8f3ae-8706-44c0-a971-232cea6ce480/-/stretch/off/-/resize/1440x/-/format/webp/ 3x" type="image/webp"/><source media="(max-width: 800px)" srcset="https://ucarecdn.com/94f8f3ae-8706-44c0-a971-232cea6ce480/-/stretch/off/-/resize/800x/-/format/webp/ 1x,https://ucarecdn.com/94f8f3ae-8706-44c0-a971-232cea6ce480/-/stretch/off/-/resize/1600x/-/format/webp/ 2x,https://ucarecdn.com/94f8f3ae-8706-44c0-a971-232cea6ce480/-/stretch/off/-/resize/2400x/-/format/webp/ 3x" type="image/webp"/><source srcset="https://ucarecdn.com/94f8f3ae-8706-44c0-a971-232cea6ce480/-/stretch/off/-/resize/1100x/-/format/webp/ 1x,https://ucarecdn.com/94f8f3ae-8706-44c0-a971-232cea6ce480/-/stretch/off/-/resize/2200x/-/format/webp/ 2x,https://ucarecdn.com/94f8f3ae-8706-44c0-a971-232cea6ce480/-/stretch/off/-/resize/3000x/-/format/webp/ 3x" type="image/webp"/><img alt="" height="640" name="Screenshot_2023_03_20_23_12_07_96_0b4788e3f52ed5249dbdd0ffe94344c7.jpg" src="https://ucarecdn.com/94f8f3ae-8706-44c0-a971-232cea6ce480/" width="300"/></picture>
+</div>

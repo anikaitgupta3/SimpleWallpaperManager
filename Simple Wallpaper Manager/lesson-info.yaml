@@ -1,0 +1,7 @@
+type: framework
+content:
+  - Basic UI
+  - RecyclerView
+  - Picasso
+  - Wallpaper class
+current_task: 3
